@@ -1,0 +1,9 @@
+{
+  "appId": "com.niko.webapp",
+  "appName": "Nama Aplikasi",
+  "webDir": "www",
+  "server": {
+    "url": "https://genesis.ministry.my.id/",
+    "cleartext": true
+  }
+}
